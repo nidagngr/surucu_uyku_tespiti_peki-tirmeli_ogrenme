@@ -1,0 +1,8 @@
+tensorflow
+opencv-python
+pillow
+matplotlib
+gymnasium
+stable-baselines3[extra]
+torch
+tensorboard
